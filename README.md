@@ -20,6 +20,39 @@
   - 🌎 Kennedy-Lugar YES Program Scholar (2022–23), California, USA.
   - ✨ Always curious, always learning, always building.
 
+## 🚀 Featured Projects
+
+### 📧 [Email Event Extractor](https://github.com/Hansika-hub)
+
+`Python` `DistilBERT` `Flask` `React` `Google APIs`
+
+An intelligent email-to-calendar automation system powered by natural language processing.
+
+- Fine-tuned DistilBERT for named entity recognition.
+- Gmail API integration with OAuth 2.0 authentication.
+- Automated extraction of event titles, dates, times and locations.
+- Cloud deployment using Vercel and Render.
+
+🔗 [Live Application](https://email-mu-eight.vercel.app/) | [Fine-tuned Model](https://huggingface.co/Hansika08/Distilbert-case-based_Fine-tuned_NER)
+
+### 🪐 [Exoplanet Hunter](https://github.com/Hansika-hub/Exoplanet-hunter)
+
+`Python` `Deep Learning` `Time-Series Analysis` `Astronomy`
+
+Machine learning-based detection of exoplanet transit signals from stellar light curves, combining astronomical data preprocessing, periodic signal identification and astrophysical signal classification.
+
+### 🏭 [HSRTextile — Manufacturing ERP](https://github.com/Hansika-hub/HSRTextile)
+
+`Python` `Odoo` `PostgreSQL` `ERP`
+
+A domain-specific ERP system designed for a textile manufacturing business, with custom inventory modules, material tracking and ongoing production and billing workflow integration.
+
+### 🤝 [Volunteer Hub](https://github.com/Hansika-hub/Volunteer-Hub)
+
+`OOP` `Software Architecture` `Application Development`
+
+A volunteer management platform for organizing opportunities and coordinating community participation, emphasizing structured architecture and maintainability.
+
 
 ## 🛠️ Tech Stack
 
