@@ -1,3 +1,4 @@
+
 <!-- <img align="right" width="180" src="./profile.jpg" alt="Hansika N M" /> -->
 
 # Hi, I'm Hansika N M 👋
@@ -6,111 +7,107 @@
 
 *Exploring intelligence, engineering solutions, and building technology with purpose.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Hansika-hub)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hansika-hub)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hansika2410201@ssn.edu.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hansika-n-m-446341288/)
 
-## About Me
+## 👩‍💻 About Me
 
-I'm a Computer Science and Engineering undergraduate at SSN College of Engineering, interested in the intersection of artificial intelligence, machine learning and software engineering.
+I'm a Computer Science and Engineering undergraduate at **SSN College of Engineering**, interested in the intersection of artificial intelligence, machine learning and software engineering.
 
-I enjoy working on problems that go beyond conventional applications — from detecting planetary signals in astronomical data and automating information extraction using language models to developing software for real-world business operations.
+I enjoy solving real-world problems — from detecting planetary signals in astronomical data to building intelligent automation systems and business applications.
 
-- Building end-to-end AI-powered applications, from data preprocessing and model training to deployment.
-- Exploring AI agents, large language models, NLP and intelligent automation.
-- Working with astronomical time-series data and machine learning for exoplanet detection.
-- Interested in backend engineering, system design and scalable software architectures.
-- Kennedy-Lugar YES Program Scholar (2022–23), with international exchange experience in California, USA.
+- 🤖 Building end-to-end AI-powered applications.
+- 🔬 Exploring scientific machine learning and astronomical data.
+- 🧠 Interested in AI agents, LLMs, NLP and intelligent automation.
+- ⚙️ Exploring backend engineering, system design and scalable architectures.
+- 🌎 Kennedy-Lugar YES Program Scholar (2022–23), California, USA.
 
-## Featured Projects
+## 🚀 Featured Projects
 
-### [Email Event Extractor](https://github.com/Hansika-hub)
+### 📧 [Email Event Extractor](https://github.com/Hansika-hub)
 
 `Python` `DistilBERT` `Flask` `React` `Google APIs`
 
-An intelligent email-to-calendar automation system that extracts event information from unstructured emails using natural language processing.
+An intelligent email-to-calendar automation system powered by natural language processing.
 
-- Fine-tuned DistilBERT for named entity recognition (NER).
+- Fine-tuned DistilBERT for named entity recognition.
 - Gmail API integration with OAuth 2.0 authentication.
-- Extraction of event titles, dates, times and locations.
-- REST API-based frontend–backend architecture.
+- Automated extraction of event titles, dates, times and locations.
 - Cloud deployment using Vercel and Render.
 
-[Live Application](https://email-mu-eight.vercel.app/) · [Fine-tuned Model](https://huggingface.co/Hansika08/Distilbert-case-based_Fine-tuned_NER)
+🔗 [Live Application](https://email-mu-eight.vercel.app/) | [Fine-tuned Model](https://huggingface.co/Hansika08/Distilbert-case-based_Fine-tuned_NER)
 
-### [Exoplanet Hunter — Astronomical Signal Detection](https://github.com/Hansika-hub/Exoplanet-hunter)
+### 🪐 [Exoplanet Hunter](https://github.com/Hansika-hub/Exoplanet-hunter)
 
 `Python` `Deep Learning` `Time-Series Analysis` `Astronomy`
 
-A machine learning project focused on identifying exoplanet transit signals from stellar light curves and distinguishing planetary candidates from astrophysical false positives.
+Machine learning-based detection of exoplanet transit signals from stellar light curves, combining astronomical data preprocessing, periodic signal identification and astrophysical signal classification.
 
-- Astronomical light-curve preprocessing and detrending.
-- Periodic transit signal identification.
-- Machine learning-based signal classification.
-- Exploration of scientific computing techniques for astronomical discovery.
-
-### [HSRTextile — Textile Manufacturing ERP](https://github.com/Hansika-hub/HSRTextile)
+### 🏭 [HSRTextile — Manufacturing ERP](https://github.com/Hansika-hub/HSRTextile)
 
 `Python` `Odoo` `PostgreSQL` `ERP`
 
-A domain-specific ERP system being developed for a family's textile manufacturing business, translating real-world manufacturing workflows into structured digital operations.
+A domain-specific ERP system designed for a textile manufacturing business, with custom inventory modules, material tracking and ongoing production and billing workflow integration.
 
-- Custom Odoo module development.
-- Yarn inventory and material tracking workflows.
-- Domain-specific data modelling for textile operations.
-- Production, labour and billing workflow integration under development.
+### 🤝 [Volunteer Hub](https://github.com/Hansika-hub/Volunteer-Hub)
 
-### [Volunteer Hub — Volunteer Management Platform](https://github.com/Hansika-hub/Volunteer-Hub)
+`OOP` `Software Architecture` `Application Development`
 
-`Object-Oriented Programming` `Software Architecture` `Application Development`
+A volunteer management platform for organizing opportunities and coordinating community participation, emphasizing structured architecture and maintainability.
 
-A volunteer management application designed to organize volunteering opportunities and coordinate community participation, with an emphasis on structured application design and maintainability.
+## 🔬 Research & Technical Exploration
 
-## Research & Technical Exploration
+- 🌌 **Astronomical ML** — TESS datasets, stellar variability, transit detection and false-positive classification.
+- 🤖 **Agent-First Software** — Autonomous agents, machine-readable interfaces, tool orchestration and permissions.
+- 🧠 **Applied NLP** — Transformer fine-tuning, named entity recognition and information extraction.
+- ⚙️ **System Design** — Scalable backend architectures and production-ready ML systems.
 
-**Astronomical Machine Learning** — Working with TESS astronomical datasets, stellar variability, transit signals and false-positive classification for machine learning-based exoplanet detection.
+## 🛠️ Tech Stack
 
-**Agent-First Software** — Exploring how software infrastructure can be redesigned for autonomous AI agents through machine-readable interfaces, tool orchestration, identity and permissions.
+**Programming Languages**
 
-**Applied Natural Language Processing** — Exploring transformer fine-tuning, named entity recognition, information extraction and intelligent document-processing workflows.
+[![Languages](https://skillicons.dev/icons?i=python,java,c,js)](https://skillicons.dev)
 
-## Tech Stack
+**Artificial Intelligence & Data Science**
 
-| Domain | Technologies |
-| --- | --- |
-| Programming Languages | Python, Java, C, JavaScript, SQL |
-| AI / ML | PyTorch, Scikit-learn, Hugging Face, Transformers |
-| Data Science | Pandas, NumPy, Matplotlib |
-| Frontend | React, HTML, CSS |
-| Backend | Flask, Spring Boot, REST APIs, Odoo |
-| Databases | PostgreSQL, SQLite, MongoDB, Redis |
-| Deployment | Vercel, Render, Docker |
-| Scientific Computing | Lightkurve, Wotan, BLS, TLS |
-| Developer Tools | Git, GitHub, Postman, VS Code, Jupyter |
+[![AI ML](https://skillicons.dev/icons?i=pytorch,sklearn)](https://skillicons.dev)
 
-## Beyond Technology
+`Hugging Face` `Transformers` `Pandas` `NumPy` `Matplotlib` `Lightkurve`
+
+**Frontend & Backend**
+
+[![Development](https://skillicons.dev/icons?i=react,html,css,flask,spring)](https://skillicons.dev)
+
+`Odoo` `REST APIs`
+
+**Databases**
+
+[![Databases](https://skillicons.dev/icons?i=postgres,sqlite,mongodb,redis)](https://skillicons.dev)
+
+**Deployment & Developer Tools**
+
+[![Tools](https://skillicons.dev/icons?i=docker,vercel,git,github,postman,vscode)](https://skillicons.dev)
+
+## 🌍 Beyond Technology
 
 I believe engineering is as much about understanding people and problems as it is about building systems.
 
-- Kennedy-Lugar YES Program Scholar (2022–23).
-- International exchange experience in California, USA.
-- Recognized for completing over 100 hours of community service during my exchange year.
-- YES Alumni leadership and community engagement.
-- Involvement in entrepreneurship, student-led initiatives and volunteering at SSN.
+- 🇺🇸 Kennedy-Lugar YES Program Scholar (2022–23).
+- 🏅 Recognized for completing 100+ hours of community service during my exchange year.
+- 🤝 YES Alumni leadership and community engagement.
+- 💡 Entrepreneurship, volunteering and student-led initiatives at SSN.
 
-## Currently Exploring
+## 📬 Let's Connect
 
-- AI agents and agent-native software infrastructure.
-- Large language models and intelligent automation.
-- Production-ready machine learning systems.
-- Distributed systems and backend architectures.
+Open to collaborations, research opportunities and meaningful conversations around AI, machine learning and software engineering.
 
-## Let's Connect
-
-I'm interested in collaborating on meaningful projects in artificial intelligence, scientific machine learning, software engineering.
-
-[GitHub](https://github.com/Hansika-hub) · [![Gmail](mailto:hansika2410201@ssn.edu.in) · [![LinkedIn](https://www.linkedin.com/in/hansika-n-m-446341288/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hansika-n-m-446341288/)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hansika2410201@ssn.edu.in)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/Hansika08)
 
 ---
 
-<p align="center"><i>Build with curiosity, engineer with intent, and create with purpose.</i></p>
+<p align="center">
+  <i>Build with curiosity, engineer with intent, and create with purpose.</i>
+</p>
