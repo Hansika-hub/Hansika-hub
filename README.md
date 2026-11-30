@@ -13,7 +13,7 @@
 
 ## 👩‍💻 About Me
 
-  -  💻 I'm interested in the intersection of artificial intelligence, machine learning and software engineering.
+  - 🔭I'm interested in the intersection of artificial intelligence, machine learning and software engineering.
   - 🌱 I'm currently learning about Agentic AI
   - 🤝 Looking to collaborate on building things
   - 📂 All of my projects are available on my [Github](https://github.com/Hansika-hub)
