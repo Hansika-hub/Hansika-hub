@@ -22,7 +22,7 @@
 
 ## 🚀 Featured Projects
 
-### 📧 [Email Event Extractor](https://github.com/Hansika-hub)
+### [Email Event Extractor](https://github.com/Hansika-hub)
 
 `Python` `DistilBERT` `Flask` `React` `Google APIs`
 
@@ -35,19 +35,19 @@ An intelligent email-to-calendar automation system powered by natural language p
 
 🔗 [Live Application](https://email-mu-eight.vercel.app/) | [Fine-tuned Model](https://huggingface.co/Hansika08/Distilbert-case-based_Fine-tuned_NER)
 
-### 🪐 [Exoplanet Hunter](https://github.com/Hansika-hub/Exoplanet-hunter)
+### [Exoplanet Hunter](https://github.com/Hansika-hub/Exoplanet-hunter)
 
 `Python` `Deep Learning` `Time-Series Analysis` `Astronomy`
 
 Machine learning-based detection of exoplanet transit signals from stellar light curves, combining astronomical data preprocessing, periodic signal identification and astrophysical signal classification.
 
-### 🏭 [HSRTextile — Manufacturing ERP](https://github.com/Hansika-hub/HSRTextile)
+### [HSRTextile — Manufacturing ERP](https://github.com/Hansika-hub/HSRTextile)
 
 `Python` `Odoo` `PostgreSQL` `ERP`
 
 A domain-specific ERP system designed for a textile manufacturing business, with custom inventory modules, material tracking and ongoing production and billing workflow integration.
 
-### 🤝 [Volunteer Hub](https://github.com/Hansika-hub/Volunteer-Hub)
+### [Volunteer Hub](https://github.com/Hansika-hub/Volunteer-Hub)
 
 `OOP` `Software Architecture` `Application Development`
 
@@ -84,10 +84,10 @@ A volunteer management platform for organizing opportunities and coordinating co
 
 I believe engineering is as much about understanding people and problems as it is about building systems.
 
-- 🇺🇸 Kennedy-Lugar YES Program Scholar (2022–23).
-- 🏅 Recognized for completing 100+ hours of community service during my exchange year.
-- 🤝 YES Alumni leadership and community engagement.
-- 💡 Entrepreneurship, volunteering and student-led initiatives at SSN.
+- Kennedy-Lugar YES Program Scholar (2022–23).
+- Recognized for completing 100+ hours of community service during my exchange year.
+- YES Alumni leadership and community engagement.
+- Entrepreneurship, volunteering and student-led initiatives at SSN.
 
 ## 📬 Let's Connect
 
