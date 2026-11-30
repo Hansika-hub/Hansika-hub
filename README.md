@@ -11,7 +11,7 @@
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hansika2410201@ssn.edu.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hansika-n-m-446341288/)
 
-## 👩‍💻 About Me
+## About Me
 
   - 🔭I'm interested in the intersection of artificial intelligence, machine learning and software engineering.
   - 🌱 I'm currently learning about Agentic AI
@@ -20,7 +20,7 @@
   - 🌎 Kennedy-Lugar YES Program Scholar (2022–23), California, USA.
   - ✨ Always curious, always learning, always building.
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### [Email Event Extractor](https://github.com/Hansika-hub)
 
@@ -54,7 +54,7 @@ A domain-specific ERP system designed for a textile manufacturing business, with
 A volunteer management platform for organizing opportunities and coordinating community participation, emphasizing structured architecture and maintainability.
 
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Programming Languages**
 
@@ -80,7 +80,7 @@ A volunteer management platform for organizing opportunities and coordinating co
 
 [![Tools](https://skillicons.dev/icons?i=docker,vercel,git,github,postman,vscode)](https://skillicons.dev)
 
-## 🌍 Beyond Technology
+## Beyond Technology
 
 I believe engineering is as much about understanding people and problems as it is about building systems.
 
@@ -89,7 +89,7 @@ I believe engineering is as much about understanding people and problems as it i
 - YES Alumni leadership and community engagement.
 - Entrepreneurship, volunteering and student-led initiatives at SSN.
 
-## 📬 Let's Connect
+## Let's Connect
 
 Open to collaborations, research opportunities and meaningful conversations around AI, machine learning and software engineering.
 
